@@ -8,6 +8,6 @@ Teams now run several AI coding agents next to their developers, each blind to w
 
 Two Forge apps: a Jira app (project page, issue panel, admin page, five tools on Atlassian's MCP server, and the read-only Rovo agent *Airspace Clerk*) and a Bitbucket merge check.
 
-**Team:** Umer Nazir ([@Umx554](https://github.com/Umx554)) · Muhammad Abdullah ([@L0adn9](https://github.com/L0adn9))
+**Team:** Umer Nazir ([@Umx554](https://github.com/Umx554)) · Muhammad Abdullah ([@L0adn9](https://github.com/L0adn9)) · Muhammad Noorullah Baig ([@noorullahbaig](https://github.com/noorullahbaig))
 
 Built for **Atlassian Codegeist 2026** · Apps for Software Teams · Best app with Atlassian MCP
